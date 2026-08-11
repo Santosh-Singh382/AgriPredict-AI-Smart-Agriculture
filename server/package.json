@@ -1,0 +1,48 @@
+{
+  "name": "agri-predict-ai-server",
+  "version": "1.0.0",
+  "description": "AgriPredict AI - AI-Powered Crop Market Price Prediction & Smart Agriculture Decision Support System (Backend API)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed:admin": "node src/seed/adminSeeder.js",
+    "seed:data": "node src/seed/dataSeeder.js",
+    "db:migrate": "node src/scripts/migrateDb.js",
+    "test": "node --test \"tests/**/*.test.js\""
+  },
+  "keywords": [
+    "agriculture",
+    "ai",
+    "crop-prediction",
+    "express",
+    "mongodb",
+    "jwt"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.10.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "csv-parser": "^3.2.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^7.4.1",
+    "express-validator": "^7.2.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.2",
+    "nodemailer": "^9.0.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}

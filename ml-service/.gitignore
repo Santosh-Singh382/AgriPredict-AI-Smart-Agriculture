@@ -1,0 +1,21 @@
+# Environment (never commit real keys)
+.env
+.env.local
+
+# Downloaded government data (data.gov.in)
+data/
+dataset/
+datasets/
+
+# Trained model artifacts (retrainable via training/)
+models/
+
+# Generated reports, metadata and datasets
+reports/
+metadata/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/

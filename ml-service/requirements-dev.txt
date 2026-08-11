@@ -1,0 +1,2 @@
+# Development / test-only dependencies (not required to run the service)
+mongomock>=4.1

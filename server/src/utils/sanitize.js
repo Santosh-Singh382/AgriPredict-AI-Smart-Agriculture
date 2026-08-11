@@ -1,0 +1,25 @@
+export function sanitizeUser(user) {
+  return {
+    id: user._id.toString(),
+    fullName: user.fullName,
+    email: user.email,
+    phone: user.phone,
+    role: user.role,
+    profileImage: user.profileImage || '',
+    profileImageProvider: user.profileImageProvider || 'local',
+    gender: user.gender || '',
+    dob: user.dob || null,
+    address: user.address || '',
+    state: user.state || '',
+    district: user.district || '',
+    village: user.village || '',
+    pincode: user.pincode || '',
+    language: user.language || 'English',
+    farmerProfile: user.farmerProfile || {},
+    buyerProfile: user.buyerProfile || {},
+    isVerified: user.isVerified,
+    isActive: user.isActive,
+    createdAt: user.createdAt,
+    updatedAt: user.updatedAt,
+  };
+}
